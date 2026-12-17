@@ -133,7 +133,7 @@
 		<Length>12.0</Length>
 		<Width>7.0</Width>
 		<Model>ST-UTT8212-030</Model>
-		<Year>2026</Year>
+		<Year>2027</Year>
 		<Weight>1300</Weight>
 		<GVW>2990</GVW>
 		<Type>Trailer</Type>
@@ -156,7 +156,7 @@
 		<Length>20.0</Length>
 		<Width>7.0</Width>
 		<Model>ST-CHWF8220-100</Model>
-		<Year>2026</Year>
+		<Year>2027</Year>
 		<Weight>2550</Weight>
 		<GVW>9900</GVW>
 		<Type>Trailer</Type>
@@ -178,7 +178,7 @@
 		<Length>20.0</Length>
 		<Width>7.0</Width>
 		<Model>ST-CHWF8220-100</Model>
-		<Year>2026</Year>
+		<Year>2027</Year>
 		<Weight>2550</Weight>
 		<GVW>9900</GVW>
 		<Type>Trailer</Type>
@@ -203,8 +203,8 @@
 		<Length>20.0</Length>
 		<Width>8.5</Width>
 		<Model>ST-TDOF10220-100</Model>
-		<Year>2026</Year>
-		<Weight>3105</Weight>
+		<Year>2027</Year>
+		<Weight>3015</Weight>
 		<GVW>9900</GVW>
 		<Type>Trailer</Type>
 		<SubType>Deck Over</SubType>
@@ -246,8 +246,8 @@
 		<Length>22.0</Length>
 		<Width>7.0</Width>
 		<Model>ST-URE8222-140</Model>
-		<Year>2026</Year>
-		<Weight>3210</Weight>
+		<Year>2027</Year>
+		<Weight>3130</Weight>
 		<GVW>14000</GVW>
 		<Type>Trailer</Type>
 		<SubType>Car Hualer</SubType>
